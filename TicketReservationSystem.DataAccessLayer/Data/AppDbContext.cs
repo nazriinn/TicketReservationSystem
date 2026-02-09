@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using Microsoft.EntityFrameworkCore;
 using TicketReservationSystem.Models;
 
-namespace TicketReservationSystem.Data;
+namespace TicketReservationSystem.DataAccessLayer.Data;
 
 public class AppDbContext : DbContext
 {
@@ -19,3 +19,4 @@ public class AppDbContext : DbContext
         );
     }
 }
+

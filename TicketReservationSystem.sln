@@ -1,9 +1,15 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36705.20 d17.14
+VisualStudioVersion = 17.14.36705.20
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketReservationSystem", "TicketReservationSystem\TicketReservationSystem.csproj", "{04098AB3-7A9D-4009-9368-EC5F27F4E504}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketReservationSystem.DataAccessLayer", "TicketReservationSystem.DataAccessLayer\TicketReservationSystem.DataAccessLayer.csproj", "{B253BC04-94B2-43CB-A7D3-E5ED96B264EF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketReservationSystem.Models", "TicketReservationSystem.Models\TicketReservationSystem.Models.csproj", "{2B907433-BCE2-4DCE-B376-21754BD8B416}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketReservationSystem.BusinessLogicLayer", "TicketReservationSystem.BusinessLogicLayer\TicketReservationSystem.BusinessLogicLayer.csproj", "{1CF4B1FD-9843-4386-B2CF-4D3BA0E75DDF}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +21,18 @@ Global
 		{04098AB3-7A9D-4009-9368-EC5F27F4E504}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{04098AB3-7A9D-4009-9368-EC5F27F4E504}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{04098AB3-7A9D-4009-9368-EC5F27F4E504}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B253BC04-94B2-43CB-A7D3-E5ED96B264EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B253BC04-94B2-43CB-A7D3-E5ED96B264EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B253BC04-94B2-43CB-A7D3-E5ED96B264EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B253BC04-94B2-43CB-A7D3-E5ED96B264EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B907433-BCE2-4DCE-B376-21754BD8B416}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B907433-BCE2-4DCE-B376-21754BD8B416}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B907433-BCE2-4DCE-B376-21754BD8B416}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B907433-BCE2-4DCE-B376-21754BD8B416}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CF4B1FD-9843-4386-B2CF-4D3BA0E75DDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CF4B1FD-9843-4386-B2CF-4D3BA0E75DDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CF4B1FD-9843-4386-B2CF-4D3BA0E75DDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CF4B1FD-9843-4386-B2CF-4D3BA0E75DDF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
